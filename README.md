@@ -42,12 +42,20 @@ npm install
 
 ### 設定環境變數
 
-在專案根目錄建立或更新 `.env`：
+複製範例檔建立本機 `.env`：
+
+```bash
+cp .env.example .env
+```
+
+再依需求修改內容：
 
 ```env
 VITE_API_BASE_URL=https://api-frontend-interview-server.metcfire.com.tw
 VITE_INTERVIEWER_NAME=YOUR_NAME
 ```
+
+`.env` 已加入 `.gitignore`，不會提交至 Git；請只提交 `.env.example`。
 
 `VITE_INTERVIEWER_NAME` 會透過 Axios interceptor 加入每一個 API request 的 `interviewerName` header。
 
